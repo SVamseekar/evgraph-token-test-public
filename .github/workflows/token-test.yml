@@ -1,0 +1,82 @@
+name: token-test
+on: workflow_dispatch
+env:
+  PROBE: IiIiVGhyb3dhd2F5IHRlc3Q6IHdoYXQgZG9lcyBgZXZncmFwaCByZWxlYXNlYCBzYXkgd2l0aCB0aGlzIEdpdEh1YiB0b2tlbj8KCnB5dGhvbjMgcHJvYmUucHkgTEFCRUwgT1dORVIvTkFNRSBbT1dORVIvTkFNRSAuLi5dCgpBc2tzIGZvciB0aGUgdG9rZW4gd2l0aG91dCBzaG93aW5nIGl0LCB1bmxlc3MgR0hfVE9LRU4gaXMgc2V0LiBUaGUgdG9rZW4gaXMgbmV2ZXIgcHJpbnRlZCBvciBzYXZlZC4KT25seSByZWFkcy4gV3JpdGVzIHJlc3VsdHMvTEFCRUwubWQsIG9yIHRoZSBqb2Igc3VtbWFyeSBpbnNpZGUgR2l0SHViIEFjdGlvbnMuCiIiIgppbXBvcnQgZ2V0cGFzcywgb3MsIHBhdGhsaWIsIHJlLCBzaHV0aWwsIHN1YnByb2Nlc3MsIHN5cywgdGVtcGZpbGUsIHZlbnYKZnJvbSBjb25jdXJyZW50LmZ1dHVyZXMgaW1wb3J0IFRocmVhZFBvb2xFeGVjdXRvcgoKQ09NTUlUID0gIjQ1ZTRjNDVlMmZmMWYzOTZiM2U1Nzk2NjNhZmY2NTNiZTEwZWEwZWUiICAjIGxhc3QgY29tbWl0IG9mIHRoZSBwdXNoZWQgYnJhbmNoCkZSQU1FV09SS1MgPSAoIm5vbmUiLCAic3NkZiIpCktJTkRTID0geyJnaXRodWJfcGF0XyI6ICJmaW5lLWdyYWluZWQgcGVyc29uYWwgdG9rZW4iLCAiZ2hwXyI6ICJjbGFzc2ljIHBlcnNvbmFsIHRva2VuIiwgImdob18iOiAiZ2ggbG9naW4iLCAiZ2hzXyI6ICJHaXRIdWIgQWN0aW9ucyBvciBhcHAgdG9rZW4ifQoKCmRlZiBpbnN0YWxsKCk6CiAgICBmb2xkZXIgPSBwYXRobGliLlBhdGgodGVtcGZpbGUuZ2V0dGVtcGRpcigpKSAvIGYiZXZncmFwaC10b2tlbi10ZXN0LXtDT01NSVR9IiAgIyBrZXB0LCBzbyB0aGUgbmV4dCBydW4gc3RhcnRzIGF0IG9uY2UKICAgIGlmIChmb2xkZXIgLyAicmVhZHkiKS5leGlzdHMoKToKICAgICAgICByZXR1cm4gZm9sZGVyIC8gImJpbi9ldmdyYXBoIgogICAgdXYgPSBzaHV0aWwud2hpY2goInV2IikKICAgIHZlbnYuY3JlYXRlKGZvbGRlciwgd2l0aF9waXA9dXYgaXMgTm9uZSwgY2xlYXI9VHJ1ZSkKICAgIGNvbW1hbmQgPSBbdXYsICJwaXAiLCAiaW5zdGFsbCIsICItcSIsICItLXB5dGhvbiIsIGZvbGRlciAvICJiaW4vcHl0aG9uIl0gaWYgdXYgZWxzZSBbZm9sZGVyIC8gImJpbi9waXAiLCAiaW5zdGFsbCIsICItcSIsICItLWRpc2FibGUtcGlwLXZlcnNpb24tY2hlY2siXQogICAgc291cmNlID0gImdpdCtodHRwczovL2dpdGh1Yi5jb20vU1ZhbXNlZWthci9ldmdyYXBoQCIgKyBDT01NSVQgKyAiI3N1YmRpcmVjdG9yeT1yZWZlcmVuY2UvcHl0aG9uLyIKICAgIHBhY2thZ2VzID0gW2Yie3B9IEAge3NvdXJjZX17cH0iIGZvciBwIGluICgiZXZncmFwaC1jb3JlIiwgImV2Z3JhcGgtcnVsZXMiLCAiZXZncmFwaCIsICJldmdyYXBoLWNsaSIsICJldmdyYXBoLXNzZGYiKV0KICAgIHN1YnByb2Nlc3MucnVuKFsqY29tbWFuZCwgKnBhY2thZ2VzXSwgY2hlY2s9VHJ1ZSkKICAgIChmb2xkZXIgLyAicmVhZHkiKS50b3VjaCgpCiAgICByZXR1cm4gZm9sZGVyIC8gImJpbi9ldmdyYXBoIgoKCmRlZiBtYWluKCk6CiAgICBsYWJlbCwgKnJlcG9zID0gc3lzLmFyZ3ZbMTpdIG9yIFsiIl0KICAgIGlmIG5vdCByZXBvcyBvciBub3QgcmUuZnVsbG1hdGNoKHIiW2EtejAtOS1dKyIsIGxhYmVsKToKICAgICAgICBzeXMuZXhpdChfX2RvY19fKQogICAgZXZncmFwaCA9IGluc3RhbGwoKSAgIyBiZWZvcmUgdGhlIHRva2VuIGV4aXN0cyBoZXJlLCBzbyBwaXAgbmV2ZXIgaGFzIGl0CiAgICB0b2tlbiA9IChvcy5lbnZpcm9uLmdldCgiR0hfVE9LRU4iKSBvciBnZXRwYXNzLmdldHBhc3MoIlBhc3RlIHRoZSB0b2tlbiAoaXQgc3RheXMgaGlkZGVuKTogIikpLnN0cmlwKCkKICAgIGlmIG5vdCByZS5mdWxsbWF0Y2gociJbIS1+XSsiLCB0b2tlbik6CiAgICAgICAgc3lzLmV4aXQoIlRoYXQgaXMgbm90IGEgdG9rZW4uIikKICAgIGtpbmQgPSBuZXh0KChuYW1lIGZvciBwcmVmaXgsIG5hbWUgaW4gS0lORFMuaXRlbXMoKSBpZiB0b2tlbi5zdGFydHN3aXRoKHByZWZpeCkpLCAidW5rbm93biBraW5kIikKICAgIG91dCA9IFtmIiMge2xhYmVsfSIsICIiLCBmIlRva2VuOiB7a2luZH0uIEV2Z3JhcGggYXQge0NPTU1JVH0uIEdJVEhVQl9BQ1RJT05TOiB7b3MuZW52aXJvbi5nZXQoJ0dJVEhVQl9BQ1RJT05TJywgJ25vdCBzZXQnKX0uIl0KCiAgICBkZWYgcmVwb3J0KGNhc2UpOgogICAgICAgIHJlcG8sIGZyYW1ld29yayA9IGNhc2UKICAgICAgICByZXR1cm4gc3VicHJvY2Vzcy5ydW4oW2V2Z3JhcGgsICJyZWxlYXNlIiwgIi0tcmVwbyIsIHJlcG8sICItLWZyYW1ld29yayIsIGZyYW1ld29ya10sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgZW52PXsqKm9zLmVudmlyb24sICJHSF9UT0tFTiI6IHRva2VufSkKCiAgICBjYXNlcyA9IFsocmVwbywgZnJhbWV3b3JrKSBmb3IgcmVwbyBpbiByZXBvcyBmb3IgZnJhbWV3b3JrIGluIEZSQU1FV09SS1NdCiAgICB3aXRoIFRocmVhZFBvb2xFeGVjdXRvcigpIGFzIHBvb2w6CiAgICAgICAgcnVucyA9IGxpc3QocG9vbC5tYXAocmVwb3J0LCBjYXNlcykpCiAgICBmb3IgKHJlcG8sIGZyYW1ld29yayksIHJ1biBpbiB6aXAoY2FzZXMsIHJ1bnMpOgogICAgICAgIG91dCArPSBbIiIsIGYiIyMge3JlcG99LCAtLWZyYW1ld29yayB7ZnJhbWV3b3JrfSIsICIiLCBmIkV4aXQgY29kZSB7cnVuLnJldHVybmNvZGV9IiwgIiIsICJPdXRwdXQ6IiwgIiIsICJgYGB0ZXh0IiwgcnVuLnN0ZG91dC5zdHJpcCgpLCAiYGBgIiwgIiIsCiAgICAgICAgICAgICAgICAiRXJyb3JzOiIsICIiLCAiYGBgdGV4dCIsIHJ1bi5zdGRlcnIuc3RyaXAoKSwgImBgYCJdCiAgICB0ZXh0ID0gIlxuIi5qb2luKG91dCkucmVwbGFjZSh0b2tlbiwgIlt0b2tlbl0iKSArICJcbiIKICAgIHByaW50KHRleHQpCiAgICBzdW1tYXJ5ID0gb3MuZW52aXJvbi5nZXQoIkdJVEhVQl9TVEVQX1NVTU1BUlkiKQogICAgdGFyZ2V0ID0gcGF0aGxpYi5QYXRoKHN1bW1hcnkpIGlmIHN1bW1hcnkgZWxzZSBwYXRobGliLlBhdGgoX19maWxlX18pLnBhcmVudCAvICJyZXN1bHRzIiAvIGYie2xhYmVsfS5tZCIKICAgIHRhcmdldC5wYXJlbnQubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKICAgIHRhcmdldC53cml0ZV90ZXh0KHRleHQsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBpZiBub3Qgc3VtbWFyeToKICAgICAgICBwcmludChmIlNhdmVkIHdpdGhvdXQgdGhlIHRva2VuOiB7dGFyZ2V0fSIpCgoKbWFpbigpCg==
+jobs:
+  all-read:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      attestations: read
+      checks: read
+      contents: read
+      pull-requests: read
+      security-events: read
+      statuses: read
+      vulnerability-alerts: read
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py all-read "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  needed-only:
+    runs-on: ubuntu-latest
+    permissions:
+      checks: read
+      contents: read
+      pull-requests: read
+      statuses: read
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py needed-only "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  without-checks:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+      statuses: read
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py without-checks "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  nothing:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py nothing "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  default:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py default "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  without-statuses:
+    runs-on: ubuntu-latest
+    permissions:
+      checks: read
+      contents: read
+      pull-requests: read
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py without-statuses "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+  without-pull-requests:
+    runs-on: ubuntu-latest
+    permissions:
+      checks: read
+      contents: read
+      statuses: read
+    steps:
+      - run: echo "$PROBE" | base64 -d > probe.py
+      - run: python3 probe.py without-pull-requests "$GITHUB_REPOSITORY" SVamseekar/evgraph
+        env:
+          GH_TOKEN: ${{ github.token }}
