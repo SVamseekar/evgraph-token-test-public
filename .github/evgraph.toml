@@ -1,0 +1,32 @@
+# Claims for testing evgraph. They say nothing about a real project.
+
+[[claim]]
+task = "ssdf:PO.2.2"
+says = "Test claim: everybody took a course."
+reviewed = 2027-01-02
+link = "https://github.com/SVamseekar/evgraph-token-test-public"
+
+[[claim]]
+task = "ssdf:PO.1.3"
+applies = false
+says = "Test claim: this repository buys no software."
+reviewed = 2027-01-02
+
+[[claim]]
+task = "ssdf:PW.7.2"
+job = "check"
+tool = "code-analysis"
+says = "Test claim: in fact this job only prints a line."
+reviewed = 2027-01-02
+
+[[claim]]
+task = "ssdf:PW.1.1"
+file = "docs/risks.md"
+document = "threat-model"
+says = "Test claim: this file stands for a threat model."
+reviewed = 2027-01-02
+
+[[claim]]
+task = "ssdf:PO.5.2"
+says = "Test claim: an old one."
+reviewed = 2025-06-01
